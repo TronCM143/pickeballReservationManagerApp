@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1007482500006",
+    "project_id": "converge-pickle-ball",
+    "storage_bucket": "converge-pickle-ball.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1007482500006:android:9dd6a5e86df79810ec5567",
+        "android_client_info": {
+          "package_name": "com.example.day16_shopping"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpF_Y50d9e7j0s9jR9PayYFcrH7APvM8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
